@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.earpieceforce.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.earpieceforce.app'
+        minSdk 23
+        // Retains Android 11 behavior for this compatibility experiment.
+        targetSdk 30
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+}
+

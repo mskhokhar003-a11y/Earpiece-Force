@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#101827</color>
+    <color name="card">#1D2939</color>
+    <color name="ink">#F8FAFC</color>
+    <color name="ink_secondary">#CBD5E1</color>
+    <color name="label">#94A3B8</color>
+    <color name="divider">#344054</color>
+    <color name="enable">#059669</color>
+    <color name="disable">#DC2626</color>
+    <color name="secondary_button">#CBD5E1</color>
+    <color name="warning">#FBBF24</color>
+    <color name="white">#FFFFFF</color>
+</resources>
+

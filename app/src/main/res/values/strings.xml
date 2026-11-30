@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Earpiece Force</string>
+    <string name="intro">Requests the closest public Android equivalent to a call-style earpiece route. It cannot guarantee that every app’s media follows it.</string>
+    <string name="status_heading">ROUTING REQUEST STATUS</string>
+    <string name="route_heading">EARPIECE ROUTING STATUS</string>
+    <string name="system_wide_heading">OTHER-APP AUDIO TEST</string>
+    <string name="compatibility_heading">COMPATIBILITY</string>
+    <string name="diagnostics_heading">LIVE DIAGNOSTICS</string>
+    <string name="enable">ENABLE EARPIECE TEST</string>
+    <string name="disable">DISABLE &amp; RESTORE</string>
+    <string name="heard_button">I HEARD ANOTHER APP THROUGH THE EARPIECE</string>
+    <string name="not_heard_button">OTHER-APP AUDIO DID NOT USE THE EARPIECE</string>
+    <string name="status_idle">Not enabled</string>
+    <string name="status_enabled">Communication-mode request active</string>
+    <string name="status_mode_not_confirmed">Communication-mode request not confirmed</string>
+    <string name="status_disabled">Disabled — previous settings restored</string>
+    <string name="status_service_not_running">No active routing service detected</string>
+    <string name="status_real_call_active">A real cellular call appears to be active — test not started</string>
+    <string name="route_idle">No routing request is active.</string>
+    <string name="route_restored">The audio mode and speakerphone preference captured by this app were restored.</string>
+    <string name="route_service_not_running">A previous test was interrupted. Android owns the current route; start a new test only after confirming normal audio.</string>
+    <string name="route_real_call_active">Earpiece Force never alters a real call. End the call before starting a communication-mode test.</string>
+    <string name="system_wide_idle">Not tested. Android cannot programmatically prove where another app’s physical audio output is playing.</string>
+    <string name="system_wide_waiting_for_test">Unverified: leave this app open in the background, play another app, and listen at the physical earpiece.</string>
+    <string name="system_wide_heard">User observed other-app audio through the earpiece. This is device-specific behavior, not an Android guarantee.</string>
+    <string name="system_wide_not_heard">User observed other-app audio did not use the earpiece. Android/Realme policy blocked or ignored system-wide media rerouting.</string>
+    <string name="test_instructions">While enabled, open one app at a time and listen at the physical earpiece. Record only what you actually hear; the Android API result alone is not proof.</string>
+    <string name="compatibility_text">Android 11 has no public API to select the built-in earpiece directly. This app requests MODE_IN_COMMUNICATION and speakerphone OFF. It cannot use MODE_IN_CALL, impersonate telephony, or force YouTube, Facebook, games, and other apps to reroute media.</string>
+    <string name="privacy_note">No microphone, phone, storage, accessibility, overlay, or network permission. The app does not record, capture, play, or inspect other apps’ audio.</string>
+    <string name="notification_channel_name">Earpiece test active</string>
+    <string name="notification_channel_description">Shows that a temporary communication audio-routing test is still active.</string>
+    <string name="notification_title">Earpiece Force test active</string>
+    <string name="notification_text">Communication routing is requested. Use Disable to restore your settings.</string>
+</resources>
+
